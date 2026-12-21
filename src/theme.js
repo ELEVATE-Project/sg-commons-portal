@@ -23,6 +23,8 @@ export const theme = {
     pageShell: "#1E3360",
     pageShellHover: "#152847",
     white: "#FFFFFF",
+    link: "#0B44C2",
+    linkHover: "#0A3AA6",
   },
   cardPalette: [
     { background: "#D52C1A", text: "#FFFFFF" },
@@ -73,7 +75,9 @@ export const theme = {
     "--listing-bg-voilet":"#59544999",
     "--listing-filter-chip-background":"#5832AC33",
     "--listing-filter-chip-background-hover":"#5832AC40",
-    "--listing-filter-chip-text":"#5E35B1"
+    "--listing-filter-chip-text":"#5E35B1",
+    "--listing-link": "#0B44C2",
+    "--listing-link-hover": "#0A3AA6",
 
   },
 }
