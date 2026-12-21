@@ -242,7 +242,14 @@
         "themes": "Themes",
         "tagsLabel": "Tags",
         "categories": "Categories",
-        "resourceType": "Resource Type"
+        "resourceType": "Resource Type",
+        "contribute": {
+            "title": "Have something to contribute?",
+            "descriptionLine1": "The Commons grows when people share their knowledge, experience, resources and practices. If you have",
+            "descriptionLine2": "something valuable to the education ecosystem, we'd love to hear from you.",
+            "ctaButton": "Contact Us to Contribute",
+            "sopLink": "To know more about the process, read the SoP."
+        }
     },
     "search": {
         "searchRotatingTexts": [

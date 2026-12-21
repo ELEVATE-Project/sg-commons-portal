@@ -1,0 +1,201 @@
+.sg-contribute {
+  position: relative;
+  width: 100%;
+  padding: 5rem 1rem;
+  overflow: hidden;
+  background: var(--listing-white);
+}
+
+.sg-contribute__inner {
+  position: relative;
+  z-index: 10;
+  max-width: 80rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.13rem;
+}
+
+.sg-contribute__title {
+  font-family: var(--source-sans-font-family, "Source Sans 3", sans-serif);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 2.44rem;
+  letter-spacing: 0;
+  color: var(--listing-black);
+  margin: 0;
+}
+
+.sg-contribute__desc {
+  font-family: var(--source-sans-font-family, "Source Sans 3", sans-serif);
+  font-weight: 400;
+  font-size: 1.38rem;
+  line-height: 2.44rem;
+  letter-spacing: 0;
+  color: var(--listing-text-bold);
+  margin: 0;
+  max-width: 80rem;
+}
+
+.sg-contribute__break {
+  display: none;
+}
+
+@media (min-width: 64.06rem) {
+  .sg-contribute__break {
+    display: block;
+  }
+}
+
+.sg-contribute__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.38rem;
+  padding: 0.88rem 1.88rem;
+  border-radius: 9999px;
+  background: var(--listing-primary);
+  color: var(--listing-white);
+  font-family: var(--primary-font-family, "Manrope", sans-serif);
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.sg-contribute__cta:hover {
+  background: var(--listing-primary-hover);
+  transform: translateY(-0.06rem);
+}
+
+.sg-contribute__link {
+  font-family: var(--source-sans-font-family, "Source Sans 3", sans-serif);
+  font-size: 1.13rem;
+  font-weight: 400;
+  line-height: 2.44rem;
+  letter-spacing: 0;
+  color: var(--listing-link);
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-underline-offset: 0.05rem;
+  text-decoration-thickness: auto;
+  text-decoration-skip-ink: none;
+}
+
+.sg-contribute__link:hover {
+  color: var(--listing-link-hover);
+}
+
+.sg-contribute__flower {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+.sg-contribute__flower--top-left {
+  top: 3.5rem;
+  left: calc(50% - 21.5rem);
+  width: 2.88rem;
+  transform: scaleX(-1);
+}
+
+.sg-contribute__flower--top-right {
+  top: 3.5rem;
+  left: calc(50% + 20rem);
+  width: 2.88rem;
+}
+
+.sg-contribute__flower--bottom-left {
+  top: 14.4rem;
+  left: calc(50% - 38.5rem);
+  width: 2.88rem;
+}
+
+.sg-contribute__flower--bottom-right {
+  top: 14.4rem;
+  left: calc(50% + 34.5rem);
+  width: 2.88rem;
+  transform: scaleX(-1);
+}
+
+@media (max-width: 48rem) {
+  .sg-contribute {
+    padding: 3.5rem 1rem;
+  }
+
+  .sg-contribute__title {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .sg-contribute__desc {
+    font-size: 0.94rem;
+    line-height: 1.5rem;
+  }
+
+  .sg-contribute__link {
+    font-size: 0.94rem;
+    line-height: 1.5rem;
+  }
+
+  .sg-contribute__flower--top-left,
+  .sg-contribute__flower--top-right,
+  .sg-contribute__flower--bottom-left,
+  .sg-contribute__flower--bottom-right {
+    width: 1.75rem;
+  }
+
+  .sg-contribute__flower--top-left {
+    top: 0.25rem;
+    left: calc(50% - 11.5rem);
+  }
+
+  .sg-contribute__flower--top-right {
+    top: 0.25rem;
+    left: calc(50% + 10rem);
+  }
+
+  .sg-contribute__flower--bottom-left {
+    top: auto;
+    bottom: 0.25rem;
+    left: calc(50% - 12rem);
+  }
+
+  .sg-contribute__flower--bottom-right {
+    top: auto;
+    bottom: 0.25rem;
+    left: calc(50% + 10.5rem);
+  }
+}
+
+@media (max-width: 30rem) {
+  .sg-contribute {
+    padding: 3rem 1rem 3.5rem;
+  }
+
+  .sg-contribute__flower--top-left,
+  .sg-contribute__flower--top-right,
+  .sg-contribute__flower--bottom-left,
+  .sg-contribute__flower--bottom-right {
+    width: 1.5rem;
+  }
+
+  .sg-contribute__flower--top-left {
+    left: calc(50% - 10.5rem);
+  }
+
+  .sg-contribute__flower--top-right {
+    left: calc(50% + 9rem);
+  }
+
+  .sg-contribute__flower--bottom-left {
+    left: calc(50% - 11rem);
+  }
+
+  .sg-contribute__flower--bottom-right {
+    left: calc(50% + 9.5rem);
+  }
+}

@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Header from "../../../components/header/Header.jsx";
 import BrowseResources from "../listing/BrowseResources.jsx";
 import Footer from "../../../components/footer/Footer.jsx";
+import ContributeSection from "../../../components/ContributeSection/ContributeSection.jsx";
 import MitraAiAssistantAside from "../listing/MitraAiAssistantAside.jsx";
 import { useRepositoryStore } from "../repository-hooks/useRepositoryStore.js";
 import { useLocation, useSearchParams } from "react-router-dom";
@@ -210,6 +211,8 @@ useEffect(() => {
           {t("common.loadingText")}
         </div>
       )}
+
+      <ContributeSection />
 
       <MitraAiAssistantAside />
 
