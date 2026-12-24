@@ -13,34 +13,40 @@ export default function ContributeSection() {
   const { t } = useTranslation();
 
   return (
-    <section className="sg-contribute">
+    <section className="contribute_section">
       {FLOWER_POSITIONS.map((position) => (
         <img
           key={position}
           src={dandelionPurple}
           alt=""
           aria-hidden="true"
-          className={`sg-contribute__flower sg-contribute__flower--${position}`}
+          className={[
+            "contribute_dandelion",
+            `contribute_dandelion_${position.replace("-", "_")}`,
+            position.startsWith("bottom") ? "contribute_dandelion_lower" : "",
+          ]
+            .filter(Boolean)
+            .join(" ")}
         />
       ))}
 
-      <div className="sg-contribute__inner">
-        <h2 className="sg-contribute__title">
+      <div className="contribute_inner">
+        <h2 className="contribute_title">
           {t("repository.contribute.title")}
         </h2>
-        <p className="sg-contribute__desc">
+        <p className="contribute_description">
           {t("repository.contribute.descriptionLine1")}
-          <br className="sg-contribute__break" />{" "}
+          <br className="contribute_break" />{" "}
           {t("repository.contribute.descriptionLine2")}
         </p>
-        <a href={CONTACT_US_LINK} className="sg-contribute__cta">
+        <a href={CONTACT_US_LINK} className="contribute_cta">
           {t("repository.contribute.ctaButton")}
         </a>
         <a
           href={SOP_LINK}
           target="_blank"
           rel="noopener noreferrer"
-          className="sg-contribute__link"
+          className="contribute_link"
         >
           {t("repository.contribute.sopLink")}
         </a>
