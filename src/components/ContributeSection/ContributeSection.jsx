@@ -1,29 +1,23 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
-import dandelionPurple1 from "assets/dandelion-purple-1.svg";
-import dandelionPurple2 from "assets/dandelion-purple-2.svg";
+import dandelionPurple from "assets/dandelion-purple-2.svg";
 import env from "../../utils/env";
 import { CONTACT_US_LINK } from "../../constants/contributeConstants";
 import "./ContributeSection.css";
 
 const SOP_LINK = `${env.LOCAL_PROXY()}/static/assets/support/support-ticket-process-sg-commons.pdf`;
 
-const FLOWERS = [
-  { src: dandelionPurple2, position: "top-left" },
-  { src: dandelionPurple2, position: "top-right" },
-  { src: dandelionPurple1, position: "bottom-left" },
-  { src: dandelionPurple1, position: "bottom-right" },
-];
+const FLOWER_POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"];
 
 export default function ContributeSection() {
   const { t } = useTranslation();
 
   return (
     <section className="sg-contribute">
-      {FLOWERS.map(({ src, position }) => (
+      {FLOWER_POSITIONS.map((position) => (
         <img
           key={position}
-          src={src}
+          src={dandelionPurple}
           alt=""
           aria-hidden="true"
           className={`sg-contribute__flower sg-contribute__flower--${position}`}
