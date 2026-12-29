@@ -5,6 +5,7 @@ export default function BrowseResourcesGrid({
   cardsSpacing = false,
   filtersInitialized,
   displayedResources,
+  hideCardDivider = false,
 }) {
   return (
     <div className="relative overflow-hidden mb-2">
@@ -34,6 +35,7 @@ export default function BrowseResourcesGrid({
                     resource={resource}
                     index={index}
                     viewMode={viewMode}
+                    hideBottomDivider={hideCardDivider}
                   />
                 </div>
               ))

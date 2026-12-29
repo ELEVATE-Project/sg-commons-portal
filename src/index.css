@@ -13,6 +13,9 @@
     --tertiary-font-family: "Montserrat", sans-serif;
     --comfortaa-font-family: "Comfortaa", cursive;
     --source-sans-font-family: "Source Sans 3", sans-serif;
+    --inter-font-family: "Inter", sans-serif;
+    --surface-dark: #1A1A1A;
+    --text-on-dark: #FFFFFF;
 }
 
 * {

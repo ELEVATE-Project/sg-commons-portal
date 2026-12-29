@@ -3,7 +3,7 @@
   width: 100%;
   padding: 5rem 1rem;
   overflow: hidden;
-  background: var(--listing-white);
+  background: var(--listing-pure-white);
 }
 
 .contribute_inner {
@@ -91,6 +91,146 @@
   color: var(--listing-link-hover);
 }
 
+.contribute_divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.contribute_divider_line {
+  width: 2.5rem;
+  height: 0.1875rem;
+  background: var(--listing-primary);
+}
+
+.contribute_divider_text {
+  font-family: var(--source-sans-font-family, "Source Sans 3", sans-serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 2.4375rem;
+  color: var(--listing-black);
+  white-space: nowrap;
+}
+
+.contribute_email_box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.63rem 1rem;
+  border-radius: 0.63rem;
+  background: var(--listing-primary-soft-bg);
+  border: 1px solid var(--listing-primary-soft-border);
+  max-width: 100%;
+}
+
+.contribute_email_icon {
+  width: 1.13rem;
+  height: 1.13rem;
+  color: var(--listing-black);
+  flex-shrink: 0;
+}
+
+.contribute_email_text {
+  font-family: var(--inter-font-family);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  color: var(--listing-black);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.contribute_email_copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--listing-black);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.contribute_email_copy svg {
+  width: 1.13rem;
+  height: 1.13rem;
+}
+
+.contribute_email_copy_wrap {
+  display: inline-flex;
+  align-items: center;
+}
+
+.contribute_email_tooltip {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translateY(-50%);
+  margin-left: 0.6rem;
+  font-family: var(--source-sans-font-family, "Source Sans 3", sans-serif);
+  font-size: 1.13rem;
+  color: var(--listing-black);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.contribute_email_copy_wrap:hover .contribute_email_tooltip {
+  opacity: 1;
+}
+
+.contribute_email_copy_wrap--toast-active .contribute_email_tooltip {
+  opacity: 0 !important;
+}
+
+.contribute_toast {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--surface-dark);
+  color: var(--text-on-dark);
+  font-family: var(--source-sans-font-family);
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.18), 0 0.125rem 0.375rem rgba(0, 0, 0, 0.12);
+  animation: contribute_toast_in 0.25s ease;
+}
+
+.contribute_toast_icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}
+
+@keyframes contribute_toast_in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
 .contribute_dandelion {
   position: absolute;
   pointer-events: none;
@@ -149,6 +289,14 @@
     line-height: 1.5rem;
   }
 
+  .contribute_divider_text {
+    font-size: 1.02rem;
+  }
+
+  .contribute_email_text {
+    font-size: 0.91rem;
+  }
+
   .contribute_dandelion_top_left,
   .contribute_dandelion_top_right,
   .contribute_dandelion_bottom_left,
@@ -188,6 +336,27 @@
     padding: 0.88rem 1.5rem;
     font-size: 1rem;
     letter-spacing: 0.02em;
+  }
+
+  .contribute_email_box {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .contribute_email_text {
+    font-size: 0.83rem;
+  }
+
+  .contribute_email_copy_wrap {
+    position: relative;
+  }
+
+  .contribute_email_tooltip {
+    top: auto;
+    left: 50%;
+    bottom: 100%;
+    transform: translateX(-50%);
+    margin-left: 0;
+    margin-bottom: 0.4rem;
   }
 
   .contribute_dandelion_top_left,

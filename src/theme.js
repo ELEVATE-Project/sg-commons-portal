@@ -65,6 +65,7 @@ export const theme = {
     "--listing-page-shell": "#1E3360",
     "--listing-page-shell-hover": "#152847",
     "--listing-white": "#FAFAF8",
+    "--listing-pure-white": "#FFFFFF",
     "--listing-pdf": "#DA1618",
     "--listing-docx": "#2563EB",
     "--listing-xlsx": "#0DB563",
@@ -78,6 +79,8 @@ export const theme = {
     "--listing-filter-chip-text":"#5E35B1",
     "--listing-link": "#0B44C2",
     "--listing-link-hover": "#0A3AA6",
+    "--listing-primary-soft-bg": "#F5EBFA",
+    "--listing-primary-soft-border": "#7F328985",
 
   },
 }
