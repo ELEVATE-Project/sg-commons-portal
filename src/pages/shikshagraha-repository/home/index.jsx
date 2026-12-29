@@ -160,7 +160,7 @@ useEffect(() => {
 }, [mediaList, navigationType, showBlockingLoader, scrollTick]);
 
   return (
-    <div className="bg-[var(--listing-white)]  relative listing-pages overflow-x-hidden overflow-y-visible" style={{...theme.vars, overflowY: 'visible'}}>
+    <div className="bg-[var(--listing-pure-white)]  relative listing-pages overflow-x-hidden overflow-y-visible" style={{...theme.vars, overflowY: 'visible'}}>
       
       <div className="container max-w-[93.75rem] mx-auto">
         <div className="min-h-screen flex flex-col align-items-center gap-4">
@@ -186,6 +186,7 @@ useEffect(() => {
       viewMode="grid"
       cardsSpacing={true}
       filtersInitialized={true}
+      hideCardDivider={true}
     />
   </div>
 </>

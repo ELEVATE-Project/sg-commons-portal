@@ -121,7 +121,7 @@ export const getSourceProviderIcon = provider => {
   }
 };
 
-export default function ResourceCard({ resource, viewMode = "grid" }) {
+export default function ResourceCard({ resource, viewMode = "grid", hideBottomDivider = false }) {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const setRepositoryScrollY = useRepositoryStore((state) => state.setRepositoryScrollY)
@@ -397,7 +397,15 @@ title={resource.organization}
 }
 
   return (
-    <div className="border-b border-gray-100 pb-2 rounded-[0.75rem]" id={`resource-${resource.id}`}>
+    <div
+      className={[
+        hideBottomDivider ? "" : "border-b border-gray-100",
+        "pb-2 rounded-[0.75rem]",
+      ]
+        .filter(Boolean)
+        .join(" ")}
+      id={`resource-${resource.id}`}
+    >
   <div
     role="button"
     tabIndex={0}
