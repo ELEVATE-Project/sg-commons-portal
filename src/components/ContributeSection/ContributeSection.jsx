@@ -33,8 +33,15 @@ export default function ContributeSection() {
     return () => clearTimeout(copyTimeoutRef.current);
   }, []);
 
-  function handleCopyEmail() {
-    navigator.clipboard?.writeText(CONTACT_EMAIL);
+  async function handleCopyEmail() {
+    if (!navigator.clipboard) return;
+
+    try {
+      await navigator.clipboard.writeText(CONTACT_EMAIL);
+    } catch {
+      return;
+    }
+
     setShowCopiedToast(true);
     clearTimeout(copyTimeoutRef.current);
     copyTimeoutRef.current = setTimeout(() => setShowCopiedToast(false), 2000);
