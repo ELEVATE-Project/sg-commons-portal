@@ -183,10 +183,8 @@
   transition: opacity 0.15s ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .contribute_email_copy_wrap:hover .contribute_email_tooltip {
-    opacity: 1;
-  }
+.contribute_email_copy_wrap:hover .contribute_email_tooltip {
+  opacity: 1;
 }
 
 .contribute_email_copy_wrap--toast-active .contribute_email_tooltip {
