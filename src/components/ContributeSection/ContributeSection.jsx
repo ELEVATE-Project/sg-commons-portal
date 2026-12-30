@@ -11,7 +11,7 @@ import {
 } from "../../constants/contributeConstants";
 import "./ContributeSection.css";
 
-const SOP_LINK = `${env.LOCAL_PROXY()}/static/assets/support/support-ticket-process-sg-commons.pdf`;
+const SOP_LINK = `${env.LOCAL_PROXY()}/static/portal/support_process_guidelines.pdf`;
 
 const FLOWER_POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"];
 
